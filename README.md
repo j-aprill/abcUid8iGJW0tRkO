@@ -1,4 +1,4 @@
-# 🎯 AI-Powered HR Candidate Ranking & Semantic Matching Pipeline (`Final_Model.ipynb`)
+# 🎯 AI-Powered HR Candidate Ranking & Semantic Matching Pipeline (`p3_model2.ipynb`)
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![NLP](https://img.shields.io/badge/NLP-Semantic%20Similarity%20%7C%20Embeddings-purple.svg)]()
